@@ -16,13 +16,3 @@ struct CityViewModel {
     let name: String
     let subtitle: String
 }
-
-struct GeocodingResponse: Decodable {
-    struct Result: Decodable {
-        let name: String
-        let country: String?
-        let latitude: Double
-        let longitude: Double
-    }
-    let results: [Result]?
-}
